@@ -1,7 +1,7 @@
 {
  "_provenance": {
   "nand2mario/z386_MiSTer": [
-   "_Unofficial Cores/z486_20261025.rbf",
+   "_Unofficial Cores/z486_20261211.rbf",
    "games/Z386/boot0.rom",
    "games/Z386/boot1.rom"
   ]
@@ -113,5 +113,17 @@
  "asset:675426728:2026-10-25T15:47:11Z": {
   "md5": "2dede57323ecfdb2ea5ba3333f161553",
   "size": 4378336
+ },
+ "asset:865435499:2026-12-11T13:06:08Z": {
+  "md5": "40cd0f9cf31e0bc72befa66d446826c4",
+  "size": 4462816
+ },
+ "asset:865435508:2026-12-11T13:06:06Z": {
+  "md5": "43cd13807709f3957f8003890eb4b1dc",
+  "size": 65536
+ },
+ "asset:865435522:2026-12-11T13:06:06Z": {
+  "md5": "4167d7806d036df1ec3aaea836f5c5df",
+  "size": 32768
  }
 }

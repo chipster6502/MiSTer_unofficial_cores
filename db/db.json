@@ -1,22 +1,22 @@
 {
   "db_id": "chipster6502/MiSTer_unofficial_cores",
   "db_url": "https://raw.githubusercontent.com/chipster6502/MiSTer_unofficial_cores/main/db/db.json.zip",
-  "timestamp": 1793392730,
+  "timestamp": 1797062889,
   "files": {
-    "_Unofficial Cores/z486_20261025.rbf": {
-      "hash": "2dede57323ecfdb2ea5ba3333f161553",
-      "size": 4378336,
-      "url": "https://github.com/nand2mario/z486_MiSTer/releases/download/20261025/z486_20261025.rbf"
+    "_Unofficial Cores/z486_20261211.rbf": {
+      "hash": "40cd0f9cf31e0bc72befa66d446826c4",
+      "size": 4462816,
+      "url": "https://github.com/nand2mario/z486_MiSTer/releases/download/20261211/z486_20261211.rbf"
     },
     "games/Z386/boot0.rom": {
-      "hash": "1f0a4c24e25ed1cd40b3f1731ebe99ae",
+      "hash": "43cd13807709f3957f8003890eb4b1dc",
       "size": 65536,
-      "url": "https://github.com/nand2mario/z486_MiSTer/releases/download/20261025/boot0.rom"
+      "url": "https://github.com/nand2mario/z486_MiSTer/releases/download/20261211/boot0.rom"
     },
     "games/Z386/boot1.rom": {
       "hash": "4167d7806d036df1ec3aaea836f5c5df",
       "size": 32768,
-      "url": "https://github.com/nand2mario/z486_MiSTer/releases/download/20261025/boot1.rom"
+      "url": "https://github.com/nand2mario/z486_MiSTer/releases/download/20261211/boot1.rom"
     }
   },
   "folders": {
